@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" width="100%" alt="Hi, I'm Phương, a .NET learner at FPT Polytechnic" />
+<img src="./banner.svg" width="100%" alt="Welcome banner with a cat" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=A35A4F&center=true&vCenter=true&width=520&lines=Software+Development+Student;Learning+.NET+backend+%26+frontend;Building+small+projects%2C+one+at+a+time;Gamer+after+compile+%F0%9F%8E%AE" alt="Software Development student learning .NET" />
 
@@ -8,18 +8,15 @@
 
 ## 🍂 About Me
 
-- 🎓 Studying **Software Development** at **FPT Polytechnic**
+- 🎓 Studying **Software Development**
 - 🌱 Learning **.NET**, both **backend** and **frontend**
 - 📚 Currently working on the fundamentals: **SQL** and **.NET**
 - 🛠️ Practicing by building **small projects**
 - 🎮 Off the keyboard (well, not really): **Valorant**, **TFT** and **CS2**
 
 ```csharp
-var phuong = new Developer
+var me = new Developer
 {
-    Name      = "Vũ Hoàng Nhật Phương",
-    Pronouns  = "he/him",
-    School    = "FPT Polytechnic",
     Learning  = new[] { ".NET", "SQL", "ASP.NET" },
     Playing   = new[] { "Valorant", "TFT", "CS2" }
 };
